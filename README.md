@@ -1,4 +1,4 @@
-This is a quadratic equations solver written on python
+This is a little guessing game. User can ask a programm to guess a colour of an item numbered from 1 to 100. After guessing user gives feedback, ob was a guess succesfull. You can see auto-generated docs using /docs
 
 Libraries used:
     FastAPI – web framework used to build the API and handle data validation.
